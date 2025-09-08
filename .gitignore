@@ -1,0 +1,12 @@
+# Node ve log dosyaları
+node_modules/
+*.log
+.env
+
+# IDE dosyaları
+.idea/
+.vscode/
+
+# Sistem dosyaları
+*.DS_Store
+Thumbs.db
