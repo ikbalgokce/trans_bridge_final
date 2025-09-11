@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Full App",
+            "type": "dart",
+            "request": "launch",
+            "program": "${workspaceFolder}/proje/flutter/lib/main.dart",
+            "cwd": "${workspaceFolder}/proje/flutter",
+            "preLaunchTask": "Start Backend"
+        }
+    ]
+}
